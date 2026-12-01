@@ -1,3 +1,6 @@
+# GELA-Cyber-Lab
+GELA Cybersecurity Learning Lab — responsible security research, defensive learning, ethical testing principles, and security documentation.
+
 GELA-Cyber-Lab
 
 GELA Cybersecurity Learning Lab
@@ -36,5 +39,4 @@ About GELA
 Global Ethical Leadership Alliance (GELA) promotes Justice, Unity, and Humanity through ethical leadership, responsible AI, and human-centered technology.
 
 Justice is Worship | Unity is Strength | Humanity is Destiny
-# GELA-Cyber-Lab
-GELA Cybersecurity Learning Lab — responsible security research, defensive learning, ethical testing principles, and security documentation.
+
