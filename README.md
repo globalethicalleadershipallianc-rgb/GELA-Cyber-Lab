@@ -39,4 +39,20 @@ About GELA
 Global Ethical Leadership Alliance (GELA) promotes Justice, Unity, and Humanity through ethical leadership, responsible AI, and human-centered technology.
 
 Justice is Worship | Unity is Strength | Humanity is Destiny
+---
+
+Repository Structure
+
+- "Ethics Guidelines" (docs/ETHICS.md)
+- "Cybersecurity Learning Roadmap" (learning/README.md)
+- "Defensive Security" (defensive/README.md)
+- "Cyber Lab Notes" (lab-notes/README.md)
+
+Learning & Research
+
+This repository supports cybersecurity education, defensive learning, ethical research principles, and responsible documentation.
+
+---
+
+GELA — Justice | Unity | Humanity
 
